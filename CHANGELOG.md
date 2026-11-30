@@ -1,6 +1,6 @@
 # Changelog
 
-## v0.2.0
+## v0.1.1
 
 Additive; no service has to change. Billing is the client of the new package and relay serves it.
 
@@ -12,6 +12,7 @@ Additive; no service has to change. Billing is the client of the new package and
   JSON, so they are not defined here.
 
 ## v0.1.0
+
 
 First release. `health` and `authorization` moved here from `zerpto-core`. `health` is unchanged on the wire. The
 identity package was renamed to `iam`, so its gRPC path changes (see below).
