@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased (next tag: v0.1.4)
+## Unreleased (next tag: v0.1.3)
 
 Additive on the wire.
 
@@ -38,9 +38,7 @@ Additive on the wire.
   leaves them empty, so a client must treat an empty `vendor_id` as "not answered" and fall back to the purchase
   order's vendor.
 
-## v0.1.3
-
-Additive on the wire; no service has to change until it bumps the tag. After a bump, servers of a service that gained
+Also in this tag. Additive on the wire; no service has to change until it bumps the tag. After a bump, servers of a service that gained
 rpcs implement them, and code that builds a message that gained fields sets them. Invoicing (customer invoices and
 vendor bills) is the new client of `accounting`, `partner`, `inventory`, `order`, `fulfillment`, `payment` and `iam`.
 Journal posting is synchronous: a refused posting fails the invoice's confirm or void.
